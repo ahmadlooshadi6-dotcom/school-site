@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>آزمون فصل اول ریاضی نهم | مجموعه‌ها</title>
+  <style>
+    @page { size: A4; margin: 16mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #172033;
+      background: #f3f5f8;
+      font-family: Tahoma, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 2;
+    }
+    .paper {
+      width: min(210mm, 100%);
+      min-height: 297mm;
+      margin: 24px auto;
+      padding: 18mm;
+      background: #fff;
+      box-shadow: 0 4px 24px #17203318;
+    }
+    h1 { margin: 0; font-size: 23px; text-align: center; }
+    .subtitle { margin: 2px 0 18px; text-align: center; color: #526078; }
+    .student-info {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 12px;
+      padding: 10px 12px;
+      border: 1px solid #aeb8c8;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+    .line { display: inline-block; min-width: 90px; border-bottom: 1px dotted #586579; }
+    .meta { display: flex; justify-content: space-between; gap: 12px; margin: 8px 0 18px; font-weight: bold; }
+    .note { padding: 8px 12px; background: #f4f7fb; border-right: 3px solid #3867a8; }
+    .question { margin: 16px 0; page-break-inside: avoid; }
+    .question-title { font-weight: bold; }
+    .points { float: left; color: #526078; font-weight: normal; }
+    .answer-space { height: 48px; border-bottom: 1px dashed #c5ccd6; }
+    .answer-space.tall { height: 76px; }
+    .options { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; margin: 6px 0; }
+    .footer { margin-top: 20px; text-align: center; color: #526078; font-size: 13px; }
+    @media print {
+      body { background: white; font-size: 14px; }
+      .paper { width: auto; min-height: auto; margin: 0; padding: 0; box-shadow: none; }
+    }
+    @media (max-width: 600px) {
+      .paper { margin: 0; padding: 20px; }
+      .student-info { grid-template-columns: 1fr; }
+      .meta { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <main class="paper">
+    <h1>آزمون ریاضی پایهٔ نهم</h1>
+    <p class="subtitle">فصل اول: مجموعه‌ها</p>
+
+    <section class="student-info" aria-label="مشخصات دانش‌آموز">
+      <div>نام و نام خانوادگی: <span class="line"></span></div>
+      <div>کلاس: <span class="line"></span></div>
+      <div>تاریخ: <span class="line"></span></div>
+    </section>
+    <div class="meta"><span>مدت آزمون: ۶۰ دقیقه</span><span>بارم: ۲۰ نمره</span></div>
+    <p class="note">پاسخ‌ها را خوانا بنویسید و در سؤال‌های محاسباتی، روش حل را نشان دهید.</p>
+
+    <section class="question">
+      <div class="question-title">۱) جاهای خالی را با واژهٔ مناسب کامل کنید. <span class="points">(۲ نمره)</span></div>
+      <div>الف) مجموعه‌ای که هیچ عضوی ندارد، مجموعهٔ ............... نامیده می‌شود.</div>
+      <div>ب) اگر هر عضو مجموعهٔ A عضو مجموعهٔ B نیز باشد، می‌گوییم A ............... B است.</div>
+      <div>پ) مجموعهٔ اعداد طبیعی بین ۱ و ۲، مجموعه‌ای ............... است.</div>
+      <div>ت) اگر A و B هیچ عضو مشترکی نداشته باشند، A ∩ B = ............... است.</div>
+    </section>
+
+    <section class="question">
+      <div class="question-title">۲) درست یا نادرست بودن عبارت‌های زیر را مشخص کنید. <span class="points">(۲ نمره)</span></div>
+      <div>الف) مجموعهٔ تهی زیرمجموعهٔ هر مجموعه‌ای است. (...............)</div>
+      <div>ب) اگر A ⊆ B و B ⊆ A باشد، آن‌گاه A = B است. (...............)</div>
+      <div>پ) مجموعهٔ اعداد زوج طبیعی، متناهی است. (...............)</div>
+      <div>ت) اجتماع دو مجموعه، شامل عضوهای مشترک آن دو مجموعه است. (...............)</div>
+    </section>
+
+    <section class="question">
+      <div class="question-title">۳) اگر A = {۱، ۲، ۳، ۴، ۶} و B = {۲، ۴، ۵، ۶} باشد، مجموعه‌های زیر را بنویسید. <span class="points">(۴ نمره)</span></div>
+      <div>الف) A ∪ B</div><div class="answer-space"></div>
+      <div>ب) A ∩ B</div><div class="answer-space"></div>
+      <div>پ) A − B</div><div class="answer-space"></div>
+      <div>ت) B − A</div><div class="answer-space"></div>
+    </section>
+
+    <section class="question">
+      <div class="question-title">۴) مجموعهٔ A را به روش نوشتن اعضا نمایش دهید و مشخص کنید متناهی است یا نامتناهی. <span class="points">(۲ نمره)</span></div>
+      <div>A = {x | x عدد طبیعی و ۲ ≤ x &lt; ۸}</div>
+      <div class="answer-space tall"></div>
+    </section>
+
+    <section class="question">
+      <div class="question-title">۵) مجموعهٔ B = {۱، ۳، ۵، ۷، ۹} را با استفاده از یک ویژگی مشترک اعضا نمایش دهید. <span class="points">(۲ نمره)</span></div>
+      <div class="answer-space tall"></div>
+    </section>
+
+    <section class="question">
+      <div class="question-title">۶) با توجه به مجموعهٔ C = {a، b، c}، به پرسش‌ها پاسخ دهید. <span class="points">(۳ نمره)</span></div>
+      <div>الف) چند زیرمجموعهٔ دوتایی می‌توان از C ساخت؟ آن‌ها را بنویسید.</div>
+      <div class="answer-space"></div>
+      <div>ب) آیا {a، b} ⊆ C است؟ دلیل بیاورید.</div>
+      <div class="answer-space"></div>
+    </section>
+
+    <section class="question">
+      <div class="question-title">۷) در یک کلاس ۳۰ نفره، ۱۸ نفر عضو گروه فوتبال و ۱۴ نفر عضو گروه والیبال هستند. اگر ۶ نفر عضو هر دو گروه باشند، چند نفر دست‌کم عضو یکی از این دو گروه‌اند؟ چند نفر عضو هیچ‌کدام نیستند؟ <span class="points">(۳ نمره)</span></div>
+      <div class="answer-space tall"></div>
+    </section>
+
+    <section class="question">
+      <div class="question-title">۸) اگر A = {x | x عدد صحیح و −۲ ≤ x ≤ ۲} باشد، تعداد زیرمجموعه‌های A را به دست آورید. <span class="points">(۲ نمره)</span></div>
+      <div class="answer-space"></div>
+    </section>
+
+    <p class="footer">موفق باشید 🌱</p>
+  </main>
+</body>
+</html>
